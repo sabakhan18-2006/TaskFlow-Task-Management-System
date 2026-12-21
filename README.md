@@ -157,16 +157,16 @@ TaskFlow uses browser LocalStorage to store task information. The application sa
 ## Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](./DASHBOARD.png)
 
 ### Add Task
-![Add Task](screenshots/add-task.png)
+![Add Task](./ADD%20TASK.png)
 
 ### My Tasks
-![My Tasks](screenshots/my-tasks.png)
+![My Tasks](./MY%20TASK.png)
 
 ### About
-![About](screenshots/about.png)
+![About](./ABOUT.png)
 
 ### Contact
-![Contact](screenshots/contact.png)
+![Contact](./CONTACT.png)
