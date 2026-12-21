@@ -153,3 +153,20 @@ TaskFlow uses browser LocalStorage to store task information. The application sa
 ## GitHub Repository
 
 [TaskFlow – Task Management System](https://github.com/sabakhan18-2006/TaskFlow-Task-Management-System)
+
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Add Task
+![Add Task](screenshots/add-task.png)
+
+### My Tasks
+![My Tasks](screenshots/my-tasks.png)
+
+### About
+![About](screenshots/about.png)
+
+### Contact
+![Contact](screenshots/contact.png)
